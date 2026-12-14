@@ -33,9 +33,6 @@ const danish = {
 ```
 
 - <img src="https://api.iconify.design/lucide/globe.svg?color=%23a78bfa" width="16" height="16" alt="" /> Check out my portfolio at **[danishsyazwan.vercel.app](https://danishsyazwan.vercel.app/)**
-- <img src="https://api.iconify.design/lucide/telescope.svg?color=%23a78bfa" width="16" height="16" alt="" /> Building full-stack apps with **Next.js**, **Laravel** and **Supabase**
-- <img src="https://api.iconify.design/lucide/box.svg?color=%23a78bfa" width="16" height="16" alt="" /> Exploring 3D on the web with **Three.js / React Three Fiber**
-- <img src="https://api.iconify.design/lucide/network.svg?color=%23a78bfa" width="16" height="16" alt="" /> Learning distributed systems: microservices, REST, SOAP and async messaging
 
 ---
 
